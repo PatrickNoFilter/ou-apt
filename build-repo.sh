@@ -9,7 +9,9 @@ cd "$(dirname "$0")"
 
 rm -f ./*.deb
 # newest .deb per package name
-for deb in ../ou-file-manager/dist/*.deb ../ou-terminal/dist/*.deb ../ou-clip/dist/*.deb; do
+for deb in ../ou-file-manager/dist/*.deb ../ou-terminal/dist/*.deb ../ou-clip/dist/*.deb \
+           ../ou-desktop/dist/*.deb ../ou-update-manager/dist/*.deb ../ou-themes/dist/*.deb \
+           ../drivers/debs/*.deb; do
     [ -e "$deb" ] || continue
     pkg="$(dpkg-deb -f "$deb" Package)"
     newver="$(dpkg-deb -f "$deb" Version)"

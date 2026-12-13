@@ -1,3 +1,101 @@
+Package: aic8800-firmware
+Architecture: all
+Version: 5.0+git20260123.5f7be68d-11
+Priority: optional
+Section: misc
+Source: aic8800
+Maintainer: "Radxa Computer Co., Ltd" <dev@radxa.com>
+Installed-Size: 13777
+Filename: ./aic8800-firmware_5.0+git20260123.5f7be68d-11_all.deb
+Size: 2368144
+MD5sum: fe39a9f084d867c9d94cca6e9963b34a
+SHA1: 0af25da30200a20c47408f2dab50e2bf3b716793
+SHA256: b8e6d136ad31ac653d363fc48e5c62c85d7b9009daddfdecec1483eea17ca67a
+SHA512: 4a194adaac432264f7987c079c07e117b4b693c40a82cef05ca37f23432fd48239a640ef50fcf006ae1324df4d08e6bbfabe2bc97fdf3bf9f592cdd4b5b03a98
+Description: Aicsemi aic8800 supplemental firmware
+ This package contains Aicsemi aic8800 firmware that are not
+ shipped by Debian.
+
+Package: aic8800-pcie-dkms
+Architecture: all
+Version: 5.0+git20260123.5f7be68d-11
+Priority: optional
+Section: misc
+Source: aic8800
+Maintainer: "Radxa Computer Co., Ltd" <dev@radxa.com>
+Installed-Size: 9129
+Depends: aic8800-firmware (= 5.0+git20260123.5f7be68d-11), dkms (>= 2.1.0.0)
+Conflicts: aic8800-dkms (<< 3.0+git20240116.ec460377-1), aic8800-sdio-dkms, aic8800-usb-dkms
+Filename: ./aic8800-pcie-dkms_5.0+git20260123.5f7be68d-11_all.deb
+Size: 1122400
+MD5sum: 3b8b5dd49c183bdb420cf96f56289efd
+SHA1: 390cf480b66f14b98b389e7de211b46b97190532
+SHA256: 737634dd30363eae27facc6e5a150fe7652d5dce6ddfc18fe1b757a529a8ae60
+SHA512: 644cc4f0369ece65dda65a003750ddbb3458d05762c59caeea5592ae06c5d7bc3790174da249e716da959ab660ec6336376e25b82ce00685d814e1e24f37c459
+Description: dkms sources for Aicsemi aic8800 PCIe Wi-Fi driver
+ This package provides the dkms source code for Aicsemi
+ aic8800 PCIe Wi-Fi driver.
+
+Package: aic8800-sdio-dkms
+Architecture: all
+Version: 5.0+git20260123.5f7be68d-11
+Priority: optional
+Section: misc
+Source: aic8800
+Maintainer: "Radxa Computer Co., Ltd" <dev@radxa.com>
+Installed-Size: 29344
+Provides: aic8800-dkms (= 3.0+git20240116.ec460377-1)
+Depends: aic8800-firmware (= 5.0+git20260123.5f7be68d-11), dkms (>= 2.1.0.0)
+Conflicts: aic8800-dkms (<< 3.0+git20240116.ec460377-1), aic8800-pcie-dkms, aic8800-usb-dkms
+Replaces: aic8800-dkms (<< 3.0+git20240116.ec460377-1)
+Filename: ./aic8800-sdio-dkms_5.0+git20260123.5f7be68d-11_all.deb
+Size: 4533856
+MD5sum: 55d917dc9abec22f0428755dd3b08247
+SHA1: ed5326382b95bb6b30962b42a694afa1606d2e4d
+SHA256: 64db0a7575d56feaed1030b9062d828dd0bff925ffb97da1226771c15cc4940f
+SHA512: ed2f2d5fab7693882891a0d2726324bb591e716ea9d21129055b05d720709226a7a6b0ceec9a8d359538e857c44fe2aaac95359f0ca37ae9e6d9201f04e1d224
+Description: dkms sources for Aicsemi aic8800 SDIO Wi-Fi driver
+ This package provides the dkms source code for Aicsemi
+ aic8800 SDIO Wi-Fi driver.
+
+Package: aic8800-usb-dkms
+Architecture: all
+Version: 5.0+git20260123.5f7be68d-11
+Priority: optional
+Section: misc
+Source: aic8800
+Maintainer: "Radxa Computer Co., Ltd" <dev@radxa.com>
+Installed-Size: 40834
+Depends: aic8800-firmware (= 5.0+git20260123.5f7be68d-11), dkms (>= 2.1.0.0)
+Conflicts: aic8800-dkms (<< 3.0+git20240116.ec460377-1), aic8800-pcie-dkms, aic8800-sdio-dkms
+Filename: ./aic8800-usb-dkms_5.0+git20260123.5f7be68d-11_all.deb
+Size: 4778304
+MD5sum: ec420ea77ac76fb12acc5672dd16dc50
+SHA1: 24382b203f98f5f37a7dcabe7233c5ea412d213a
+SHA256: 259afbffa82780e4468c0082ecacc8457590dbb118f8a02edd12a702808a7b89
+SHA512: 319e68f532b7edab1d53e59a485d163b1bf131703c1eea230f604b1c81801862fedcb45fbc8252ef9ee7f56dcf4e05ab7d89c6a3bb4947b5bb11316f6a0cb250
+Description: dkms sources for Aicsemi aic8800 USB Wi-Fi driver
+ This package provides the dkms source code for Aicsemi
+ aic8800 USB Wi-Fi driver.
+
+Package: ou-desktop
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: OU Linux <164853302+PatrickNoFilter@users.noreply.github.com>
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-wnck-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-ayatanaappindicator3-0.1, librsvg2-common, xfwm4, xfce4-settings, xfconf, network-manager, x11-utils, x11-xserver-utils, libnotify-bin, policykit-1-gnome, light-locker, adwaita-icon-theme, dbus-user-session, bluez, pulseaudio-utils, rfkill, brightnessctl
+Recommends: ou-themes, ou-update-manager, ouclip
+Filename: ./ou-desktop_0.1.0_amd64.deb
+Size: 10581944
+MD5sum: 1fa5a7168fa3dd70631979edac241468
+SHA1: ede722440535929f42d41d0383c351388239f648
+SHA256: 7ae7ce452f67c1929bcd6cf7678363792b289b358024700db8571f12a5815574
+SHA512: c04600a4a500879faa4ee0193a74012fc42d33032d151f8ce44d98b1531e897105faf889e0b9343a1256638c53af5bf040b0de6908599274daf5b64c3acab6b6
+Description: OU Desktop - the GTK3 desktop shell for OU Linux
+ The desktop, panel, launcher, quick settings, settings app and session
+ helpers of OU (Orang Utan) Linux.
+
 Package: ou-file-manager
 Architecture: amd64
 Version: 0.0.4
@@ -33,6 +131,40 @@ SHA256: 899b80004f90aabe2431fe1433ec41f2e439fef36620be3c3a248d6c487f803e
 SHA512: 9fdf8c840966a15073936209637f7abd70599fbec6783ef9eec64962106cb4d1d4d4289b5073f19ef9702b7d4810d8db62032a4e3d49f060dd0857917821414f
 Description: OU Terminal - a Rust terminal for OU Linux
  A lightweight X11 terminal built in Rust with the OU theme palette.
+
+Package: ou-themes
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: x11
+Maintainer: OU Linux <164853302+PatrickNoFilter@users.noreply.github.com>
+Depends: gtk-update-icon-cache | libgtk-3-0t64
+Filename: ./ou-themes_1.0.0_amd64.deb
+Size: 19792072
+MD5sum: bf32c715316ab44d2e416384febcbfcf
+SHA1: b12cdb7d9770f3d768adbc8321f3c29bd5c9f4c3
+SHA256: 79b7cfc2ddbe85ac7d12e6a53a95ed2ffb6fac49d47a33cb9c54f54561810bb6
+SHA512: eee02291a342316e517b931d65fde70fb7bb48a970c75f4f2e14389e20e1045d6bf46dbe4b4df2c24f0327cfe31c6bdf75b2005c027d57cde204816b372b36c3
+Description: OU themes - GTK3, icon and window themes for OU Linux
+ The OU-Utopia, Canopy-City and Canopy-City-Blue themes with their icon sets,
+ terminal colour schemes and wallpapers.
+
+Package: ou-update-manager
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: OU Linux <164853302+PatrickNoFilter@users.noreply.github.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, apt, pkexec | policykit-1
+Filename: ./ou-update-manager_1.0.0_amd64.deb
+Size: 42512
+MD5sum: a34c4e97131958ea627e83922da93fe4
+SHA1: 01df9d461629f83a2084ce3585812b9b02b3fbba
+SHA256: c1ac1c13174d00c311387e3d8c2882e18cb1c3969c4cdae1c9b6ae9a3d419b7f
+SHA512: f9b396eb0cc06682b3af0d56fbc9e00a93c6244fd816f0f4488662bd69c235b6902c20f80d7cf38afee234c0db725f0d0e8acd1a13ee54d70efb66ab13bf841a
+Description: OU Update Manager - update risk monitor for OU Linux
+ Checks available APT updates, scores their risk for the running system and
+ offers a safe apply with snapshots and automatic dpkg repair.
 
 Package: ouclip
 Architecture: amd64
