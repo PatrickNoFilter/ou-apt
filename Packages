@@ -84,14 +84,14 @@ Version: 0.1.0
 Priority: optional
 Section: x11
 Maintainer: OU Linux <164853302+PatrickNoFilter@users.noreply.github.com>
-Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-wnck-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-ayatanaappindicator3-0.1, librsvg2-common, xfwm4, xfce4-settings, xfconf, network-manager, x11-utils, x11-xserver-utils, libnotify-bin, policykit-1-gnome, light-locker, adwaita-icon-theme, dbus-user-session, bluez, pulseaudio-utils, rfkill, brightnessctl
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-wnck-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-ayatanaappindicator3-0.1, librsvg2-common, xfwm4, xfce4-settings, xfconf, network-manager, x11-utils, x11-xserver-utils, libnotify-bin, lxpolkit | policykit-1-gnome | polkit-1-auth-agent, light-locker, adwaita-icon-theme, dbus-user-session, bluez, pulseaudio-utils, rfkill, brightnessctl
 Recommends: ou-themes, ou-update-manager, ouclip
 Filename: ./ou-desktop_0.1.0_amd64.deb
-Size: 10581944
-MD5sum: 1fa5a7168fa3dd70631979edac241468
-SHA1: ede722440535929f42d41d0383c351388239f648
-SHA256: 7ae7ce452f67c1929bcd6cf7678363792b289b358024700db8571f12a5815574
-SHA512: c04600a4a500879faa4ee0193a74012fc42d33032d151f8ce44d98b1531e897105faf889e0b9343a1256638c53af5bf040b0de6908599274daf5b64c3acab6b6
+Size: 10582044
+MD5sum: d8dad9e55c0167644a6813ed5b54e057
+SHA1: b7e20806ad31f6bc0f2fb823589b885693fadf8d
+SHA256: eb958f0bd4655218c31656aadb77ecbe8b887fabb7242f3d2461cfbf638926ab
+SHA512: 9cb909250105c302d360ec7d5ca3519a4baacb07d5044c676f9c2a7dbf5cfe43796de2fe1e35a643f15bbe2b4d6ff411a8979d319ebad20c03a7213fb1eb18ec
 Description: OU Desktop - the GTK3 desktop shell for OU Linux
  The desktop, panel, launcher, quick settings, settings app and session
  helpers of OU (Orang Utan) Linux.
