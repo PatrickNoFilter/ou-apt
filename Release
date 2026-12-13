@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: ou
+Components: main
+Date: Sun, 13 Dec 2026 15:02:18 +0000
+Label: OU Linux apps
+Origin: OU Linux
+Suite: stable
+MD5Sum:
+ 8b409eaf745bc314fb5932b011f4ec08             2678 Packages
+ 6b3c5b17239afe1b90e438fb24eb5b11             1301 Packages.gz
+ 3e41f4a764e6d5bb682ee75e249ce764              141 Release
+SHA1:
+ ae39cace410d1b0095564a07523ce55d0f125ff3             2678 Packages
+ 2cbe1fd5e2be860ff0707473083ee622c4302922             1301 Packages.gz
+ e57e3ca973ea4583e4e404a2d04c3866f851dbc4              141 Release
+SHA256:
+ 09e23ad79ac4e8aa8328c853eba66d64c0aa7b9f5439f9436441df6e1ff3abef             2678 Packages
+ 2a197cbf22911c9cf45f25ddd195e94381a02d549d2c1dc7014e1b933a76d5b8             1301 Packages.gz
+ ae7f550ec7effcd7cc2db95cedf94323b1407c93664ef74ad007e52ec0c793cc              141 Release
+SHA512:
+ 454852049c517cc47552667d59036743e35a1f7090630fee042cd4adc31d3e8ea451882dd7caf03bcbb5016e65da718a4c4b6578cad55de42d2f42f5d1095b76             2678 Packages
+ 8241d0c7abedb5d00f2aae169661d4c3d9314b06fc366d6d2e0c8caef0b231de080ff7a1ebab7bb36c0d52c64593154d261e03db4024b0539e021655bdb9a77b             1301 Packages.gz
+ f7ecc04e9d58142cf7953914b67ffcdbb9897145c7c289c9c3048bf64b7fc6a0335c8aad125f6cc283a9b64d75c313bbb5d874b2bf7d0d6538ad90fffab8655f              141 Release

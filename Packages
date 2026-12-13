@@ -1,0 +1,58 @@
+Package: ou-file-manager
+Architecture: amd64
+Version: 0.0.4
+Priority: optional
+Section: x11
+Maintainer: OU Linux <164853302+PatrickNoFilter@users.noreply.github.com>
+Depends: libc6, libgcc-s1, libgtk-3-0t64, libglib2.0-0t64, libgdk-pixbuf-2.0-0, libcairo2, libpango-1.0-0, libatk1.0-0t64, libx11-6
+Recommends: xdg-utils
+Filename: ./ou-file-manager_0.0.4_amd64.deb
+Size: 4280432
+MD5sum: f793a67cc1718d556a723c3aad14a5dc
+SHA1: fbc5924442f80ea2dcbd450f48461579d7ec24f0
+SHA256: 85e07af487fccb45dc241a27c68ba3349f6353387212a242ef6ab0077148991b
+SHA512: fa950dd14a2898218c43f55ac1ce243ceed08625293a7ce81cf627c2d8fa11e2eb7c23cf69d0b511ce39c28f7a56e0237ab214115d447e3ed299c93e2ba3bb72
+Description: OU File Manager - a Rust file manager for OU Linux
+ A Thunar-inspired file manager built in Rust with the OU theme palette.
+ The default frontend is GTK3; the original egui build is installed as
+ ou-file-manager-egui.
+
+Package: ou-terminal
+Architecture: amd64
+Version: 0.0.5
+Priority: optional
+Section: x11
+Maintainer: OU Linux <164853302+PatrickNoFilter@users.noreply.github.com>
+Depends: libc6, libgcc-s1, libgtk-3-0t64, libglib2.0-0t64, libgdk-pixbuf-2.0-0, libcairo2, libpango-1.0-0, libatk1.0-0t64, libx11-6
+Recommends: xdg-utils
+Filename: ./ou-terminal_0.0.5_amd64.deb
+Size: 3732648
+MD5sum: 4ede2f7d988cd07936df25533a598c3a
+SHA1: 9582055e3c654ab26f3661087286b66a73d52d98
+SHA256: 899b80004f90aabe2431fe1433ec41f2e439fef36620be3c3a248d6c487f803e
+SHA512: 9fdf8c840966a15073936209637f7abd70599fbec6783ef9eec64962106cb4d1d4d4289b5073f19ef9702b7d4810d8db62032a4e3d49f060dd0857917821414f
+Description: OU Terminal - a Rust terminal for OU Linux
+ A lightweight X11 terminal built in Rust with the OU theme palette.
+
+Package: ouclip
+Architecture: amd64
+Version: 0.0.2
+Priority: optional
+Section: utils
+Maintainer: PatrickNoFilter <164853302+PatrickNoFilter@users.noreply.github.com>
+Installed-Size: 26736
+Depends: libc6
+Recommends: xdotool
+Filename: ./ouclip_0.0.2_amd64.deb
+Size: 8006084
+MD5sum: 60fdaea74eedac105ca407dac1bc1985
+SHA1: 6898135e7fa1b37fe69f21203b1947d3bf841bfc
+SHA256: 9bb160c68661fabf60f72161db2bf7c993abd814810f7f3d3694c9642e717229
+SHA512: e6a1b593e1d9c7317074b42b8adc2af78db6fe15cc47e6f389e886ddac5342b0c1bf2bc8a769defd55d5def5ad6590fe2922606fe6a6ac7b2c93aa65810491e3
+Homepage: https://github.com/PatrickNoFilter/ou-clip
+Description: Clipboard history manager for OU Desktop
+ OuClip runs a small daemon that keeps a searchable history of everything
+ copied to the clipboard (text, HTML, images and file lists), with pinning,
+ tags and size limits. A popup picker, a StatusNotifier tray icon and a
+ command line client let you search the history and paste old entries back.
+
