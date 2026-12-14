@@ -151,17 +151,17 @@ Description: OU themes - GTK3, icon and window themes for OU Linux
 
 Package: ou-update-manager
 Architecture: amd64
-Version: 1.0.0
+Version: 1.0.1
 Priority: optional
 Section: admin
 Maintainer: OU Linux <164853302+PatrickNoFilter@users.noreply.github.com>
 Depends: python3, python3-gi, gir1.2-gtk-3.0, apt, pkexec | policykit-1
-Filename: ./ou-update-manager_1.0.0_amd64.deb
-Size: 42512
-MD5sum: a34c4e97131958ea627e83922da93fe4
-SHA1: 01df9d461629f83a2084ce3585812b9b02b3fbba
-SHA256: c1ac1c13174d00c311387e3d8c2882e18cb1c3969c4cdae1c9b6ae9a3d419b7f
-SHA512: f9b396eb0cc06682b3af0d56fbc9e00a93c6244fd816f0f4488662bd69c235b6902c20f80d7cf38afee234c0db725f0d0e8acd1a13ee54d70efb66ab13bf841a
+Filename: ./ou-update-manager_1.0.1_amd64.deb
+Size: 42496
+MD5sum: a2efedbfc636a62a207f674b90ac05c0
+SHA1: 69023774bf59a9e920ceec6a059c1049787d4808
+SHA256: 470b8306b09b4f126f257d8f564fed253990768aae59f523ad01d7151e1c4c5c
+SHA512: e64c57a9814b520f47242190ee06c973d349a4e28a4edda833c7bf93a1604a37a588275700a8fe2aaf420880cbd45769cc616e191bef3a5401c39b0584835a4e
 Description: OU Update Manager - update risk monitor for OU Linux
  Checks available APT updates, scores their risk for the running system and
  offers a safe apply with snapshots and automatic dpkg repair.
