@@ -168,19 +168,19 @@ Description: OU Update Manager - update risk monitor for OU Linux
 
 Package: ouclip
 Architecture: amd64
-Version: 0.0.4
+Version: 0.0.5
 Priority: optional
 Section: utils
 Maintainer: PatrickNoFilter <164853302+PatrickNoFilter@users.noreply.github.com>
 Installed-Size: 26740
 Depends: libc6
 Recommends: xdotool
-Filename: ./ouclip_0.0.4_amd64.deb
-Size: 8010292
-MD5sum: dd901b35565fbbc6e982f8726b589d12
-SHA1: c8b32f9717e435645ae142daf8cf512a9be61c37
-SHA256: 8cef8c39512f03937b8c55680b219f9267df79ff9a485466134512b9d77fa93d
-SHA512: 1ecc2a18ae866018c4923269ea4460145282aaa2147c2bdd8e8c3ee7983053a485a4f09c48cec32f325dadb7f61bbca8ad0c6960089710493970b1cc952768bc
+Filename: ./ouclip_0.0.5_amd64.deb
+Size: 8008356
+MD5sum: b652e75edaf2b0921277d8f2f3f928ce
+SHA1: 2507ed9c04ce808e496d22394b4168f8e33963e8
+SHA256: 037d5be2c6e13e62775d8d5d6ad47b75b87634350a61ae274666f745dd57b223
+SHA512: 2265b9666e86ecff600ff68ae5252bcee362981b9964558b6a6d1b1ded4082e81fa35ec642379b8054a86a593ffdb54393e304e39b82710ce8bdcdead7485f06
 Homepage: https://github.com/PatrickNoFilter/ou-clip
 Description: Clipboard history manager for OU Desktop
  OuClip runs a small daemon that keeps a searchable history of everything
