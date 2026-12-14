@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: ou
 Components: main
-Date: Mon, 14 Dec 2026 04:29:36 +0000
+Date: Mon, 14 Dec 2026 04:57:57 +0000
 Label: OU Linux apps
 Origin: OU Linux
 Suite: stable
 MD5Sum:
- 12f74f10bdba9202137eed74fd1d537a             8907 Packages
- 37adb75f2a6c5ee6c4df63d3b7ec9696             3569 Packages.gz
- 36eeb2da8114614d468b2197641bcee0              141 Release
+ 2b4ced944da48e2b8af3682c5e0b4efe             8907 Packages
+ ec4535c4015d0168b727490667261056             3568 Packages.gz
+ 9bcc528571185ed3973d8b1f7b9b0750              141 Release
 SHA1:
- cf0a6d59319d75cc03fc1ba0a5247463d7e28ad9             8907 Packages
- 23dbb8bbe14e51066deb5fac7fb62ff0f434ae24             3569 Packages.gz
- 30642fe73b761bfd5bd321da462a2c4bab145073              141 Release
+ e53b7ea9914305237dd788a6059e7ba63026bba3             8907 Packages
+ f459b01a809acfa2aec0cf847717a275cf9db376             3568 Packages.gz
+ fffce01d8361c837794d73dac942d5bbea222afb              141 Release
 SHA256:
- 708331afc635d6445e940bd5866949fcc9de96f83b2228d2830744dab27c2581             8907 Packages
- c1fa141b955b15dab640c74c285d18e9c7d043fcc51274a5a5feb8d2d3584fb6             3569 Packages.gz
- 678504a076d80350d80f6259d0e751a691e073278bfb9897047c210ff76949e5              141 Release
+ 8b0477665ff99b01ee3cf028f4c51e522010b1f1053719ad462e7da7a31273bd             8907 Packages
+ 0c2baacc103524ffcf7d19419b97d1aeaafdb9b6a49881a040d4e2bb6594ff59             3568 Packages.gz
+ a10649b29766c6cc7dfcd41bbacdec4531a0b7f1bc463a66dbf6b03ca6c2dcca              141 Release
 SHA512:
- 9913c537e3b54f4cab4097f6a0694a6da5e10c9ddd3faf96dcf979e06e4d4352932272eaade05d421a26190a876fc459e8056f570fea6a7d7327ffe7790c58af             8907 Packages
- 52f5e44dca871e5dfa21364ab41f9493f9c03b66050c8077e54666683e0cba13fff5f0c08318eea6ecd19f8801158fab1845364ce09f08da3eedba3bf071999c             3569 Packages.gz
- 57085d4321fd5d6bc7e32061381183bec84cd9ad2d382d8cb2f971c0860ef04542b4adffa34b338fa5643954c13cded041f104b8dfe898d129c57af51646145e              141 Release
+ 233b76082a19935e757fc07932b8c8aeb2f8db2044cb534dcb6a4a33db485c16c860e6a7a215a84d7b6f0ab9ac76f4f8a81ba2a24741020350f04d3b0493ec70             8907 Packages
+ b280835ba3e3ced2fdab3e6b541d9df4c0945bc8bf97e97197c0a525b6f40518abdf7ed7aef3a99156911ca5ceb10c7c747527310bd33206bcd2f323e7e5faf0             3568 Packages.gz
+ 059edf3cb3dc4664f43e66eb7c36dbe7b0940a5410fe91381b09400569c99d35182155fb4007ba528c7538782d71304ef71c642549e11076c7f5e1cdaba7d563              141 Release
