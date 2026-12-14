@@ -80,18 +80,18 @@ Description: dkms sources for Aicsemi aic8800 USB Wi-Fi driver
 
 Package: ou-desktop
 Architecture: amd64
-Version: 0.1.7
+Version: 0.1.8
 Priority: optional
 Section: x11
 Maintainer: OU Linux <164853302+PatrickNoFilter@users.noreply.github.com>
 Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-wnck-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-ayatanaappindicator3-0.1, librsvg2-common, xfwm4, xfce4-settings, xfconf, network-manager, x11-utils, x11-xserver-utils, libnotify-bin, lxpolkit | policykit-1-gnome | polkit-1-auth-agent, light-locker, adwaita-icon-theme, dbus-user-session, bluez, pulseaudio-utils, rfkill, brightnessctl
 Recommends: ou-themes, ou-update-manager, ouclip, tesseract-ocr
-Filename: ./ou-desktop_0.1.7_amd64.deb
-Size: 10586584
-MD5sum: 545f94a8b9deb8bf21ee8720647fdc25
-SHA1: eec112f210c7e477b0246a2fc2ad0b0b570a8ae8
-SHA256: 4862221b94183f1a8a9e05fe63b2bc3e284a7ad8e6ddc75140e515197a4e7855
-SHA512: c87396296609c0c4c5ae25c5e00456522d25c048ecc76f158eaadc51cb4bee53403d9cf250822de16d1ed8ba23af4240293e770230959b40d447b540e3384c2d
+Filename: ./ou-desktop_0.1.8_amd64.deb
+Size: 10586944
+MD5sum: 211347078d535893cfa7fce675298fb9
+SHA1: a87600ab3851f98c1742d75653c9210ee183ef93
+SHA256: 539fbacac406327cd95caa7d4150bfa11049254b9fc95c6f55ab3b6bade62dc2
+SHA512: ea5d7eae367056bd66e59313d9b9a1b9fb8fd3f961ef7d7de17bce93c71d5f55a5e04a430828fc8fb25576581d9af79024fc4e44d279e288841ec01a7ba1c4d1
 Description: OU Desktop - the GTK3 desktop shell for OU Linux
  The desktop, panel, launcher, quick settings, settings app and session
  helpers of OU (Orang Utan) Linux.
